@@ -16,3 +16,6 @@ for number in list_of_numbers:
     if missing_number in list_of_numbers:
         pairs.add((number, missing_number))
 print (pairs)
+
+#to see the first 10 pairs use slicing
+print (list(pairs)[:5])
